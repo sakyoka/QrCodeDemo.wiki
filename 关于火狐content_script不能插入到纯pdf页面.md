@@ -1,0 +1,1 @@
+  经过测试，谷歌是没有问题的，但是在火狐上发现content_script并不能插入到file:\\xxxx.pdf、http:\\xxx.pdf。处理方式需要用一个pdf控件展示pdf,这样这个页面就存在content_script，还有火狐api明确addons.mozilla.org域下也不能插入。另外可以看有关于此问题https://bugzilla.mozilla.org/show_bug.cgi?id=1454760
